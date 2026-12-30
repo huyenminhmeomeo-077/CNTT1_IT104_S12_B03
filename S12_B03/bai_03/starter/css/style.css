@@ -105,9 +105,9 @@ img {
 }
 
 .main-nav ul {
-  gap: 4px;
   display: flex;
   flex-direction: column;
+  gap: 4px;
   margin: 0;
   padding: 0;
   list-style: none;
